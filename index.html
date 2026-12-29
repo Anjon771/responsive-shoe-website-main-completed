@@ -1,41 +1,60 @@
 <!DOCTYPE html>
-   <html lang="en">
-   <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trail | Boots for bad paths</title>
+<meta name="description" content="A hiking boot page where a boot walks up a mountain as you scroll, with sizes and a basket.">
+<link rel="icon" href="img/white.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Trail</a>
+  <nav aria-label="Main"><a href="#make">The climb</a><a href="#menu">Boots</a><a href="#about">Care</a><a href="#find">Fit</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<svg class="hill h1a" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0 400V260L180 120 300 210 470 40 640 230 790 130 960 260 1200 90V400Z" fill="#8fc7a0"/></svg><svg class="hill h2a" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0 400V330L240 200 420 290 640 160 860 300 1010 220 1200 310V400Z" fill="#2f6b46"/></svg>
+  <h1><span><i>Boots for</i></span> <span><i>bad paths</i></span></h1>
+  <div class="prod"><img src="img/white.webp" alt="A white and black hiking boot" width="985" height="847"></div>
+  <div class="say"><p>Mud, stones, and the last bus home. They handle all three.</p><a class="btn" href="#menu">See the boots</a></div>
+</div></section>
 
-      <!--=============== FAVICON ===============-->
-      <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600" preserveAspectRatio="xMidYMax slice"><circle id="sunny" cx="470" cy="130" r="52" fill="#ffb627"/><path d="M0 600V470L150 380 250 420 420 150 480 110 540 170 600 260V600Z" fill="#2f6b46"/><path d="M420 150 480 110 540 170 512 196 486 168 462 200 440 176Z" fill="#fff"/><path d="M0 600V540L200 470 380 520 600 440V600Z" fill="#14281d"/><path id="path" d="M30 500C110 470 140 400 205 408S270 420 318 330 390 220 478 112" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="5" stroke-dasharray="4 14" stroke-linecap="round"/><path id="trod" d="M30 500C110 470 140 400 205 408S270 420 318 330 390 220 478 112" fill="none" stroke="#ffb627" stroke-width="8" stroke-linecap="round"/><g id="flag"><path d="M480 112V44" stroke="#14281d" stroke-width="7" stroke-linecap="round"/><path d="M480 46l52 17-52 18Z" fill="#e2492f"/></g><g id="boot"><image transform="scale(-1 1)" href="img/white.webp" x="-92" y="-134" width="172" height="152"/></g></svg></div>
+  <div><h2>The climb</h2><ol id="steps">
+    <li><h3>Mud, right away</h3><p>The first bridge is always gone. High collar, dry socks.</p></li>
+    <li><h3>Then loose stones</h3><p>Wide lugs bite sideways, so you do not slide back.</p></li>
+    <li><h3>The steep part</h3><p>Stiff in the middle. Your calves do less work.</p></li>
+    <li><h3>A flag and a sandwich</h3><p>Take the photo, then sit down. You earned the good one.</p></li>
+  </ol></div>
+</div></div></section>
 
-      <!--=============== REMIXICONS ===============-->
-      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.5.0/remixicon.css" crossorigin="">
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Boots</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
 
-      <!--=============== SWIPER CSS ===============-->
-      <link rel="stylesheet" href="">
-
-      <!--=============== CSS ===============-->
-      <link rel="stylesheet" href="assets/css/styles.css">
-
-      <title>Responsive shoe website - Bedimcode</title>
-   </head>
-   <body>
-      <!--==================== HEADER ====================-->
-      <header class="header" id="header">
-         
-      </header>
-
-      <!--==================== MAIN ====================-->
-      <main>
-         <!--==================== HOME ====================-->
-         <section class="home">
-            
-         </section>
-      </main>
-
-      <!--=============== SWIPER JS ===============-->
-      <script src=""></script>
-
-      <!--=============== MAIN JS ===============-->
-      <script src="assets/js/main.js"></script>
-   </body>
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Mud is not dirt</h2><p class="rise">Let it dry, knock it off, then use a soft brush. Soap only when you must.</p><p class="rise">Keep them away from the radiator. Newspaper inside works better.</p></div>
+  <div class="pic2 rise"><img src="img/olive.webp" alt="An olive green hiking boot" width="977" height="813" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/black.webp" alt="A black hiking boot" width="962" height="833" loading="lazy"></div>
+  <div><h2 class="rise">Leave a thumb of space</h2><p class="rise">Feet grow on the way down. Try them in the evening, with the socks you will really wear.</p><p class="rise"><a class="btn" href="#menu">Find your size</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(38vw,600px)"><span style="--i:0">T</span><span style="--i:1">r</span><span style="--i:2">a</span><span style="--i:3">i</span><span style="--i:4">l</span></p><div class="wrap foot"><p>Tell someone where you are going.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>
